@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_small">12dp</dimen>
+    <dimen name="padding_medium">24dp</dimen>
+    <dimen name="elevation_small">6dp</dimen>
+    <dimen name="image_height">600dp</dimen>
+    <dimen name="height_small">120dp</dimen>
+    <dimen name="space_small">12dp</dimen>
+    <dimen name="space_medium">20dp</dimen>
+    <dimen name="clip_medium">16dp</dimen>
+    <dimen name="padding_large">64dp</dimen>
+    <dimen name="icon_size_small">32dp</dimen>
+    <dimen name="icon_size_large">200dp</dimen>
+    <dimen name="spacer_height">24dp</dimen>
+    <dimen name="spacer_width">24dp</dimen>
+    <dimen name="tablet_width">600dp</dimen>
+    <dimen name="permanent_drawer_width">250dp</dimen>
+    <dimen name="modal_drawer_width">300dp</dimen>
+</resources>
